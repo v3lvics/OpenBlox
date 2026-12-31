@@ -25,6 +25,10 @@ Use a separate test experience. A different place in the same experience can sha
 2. **Production workflow** Add authorized read-only browsing, version comparison, redacted export and single-key restore drills in an isolated test experience.
 3. **Advanced free tools** Offer guarded edits, local backups and verified restores for supported stores after conflict and recovery testing. Keep all safety checks free.
 
+## Distribution plan
+
+Keep backups, conflict checks, dry runs and supported restores free. Schedules and team approvals are potential Cloud operations. Defer any paid offering until a synthetic recovery drill and access review pass. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Managed data operations.** Explore scheduled backups, multi-person approval, expiring access, staged migrations, retention controls and audit exports. Start with a synthetic staging service. A production offering depends on a separate permissions, privacy, reliability and operating-cost review.

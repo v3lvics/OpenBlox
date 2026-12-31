@@ -25,6 +25,10 @@ Model Motor6D rigs and bone hierarchies separately. A bone link does not imply e
 2. **Production workflow** Add paired editing, customizable axes, joint templates, IK chain setup, pose sweeps and bone inspection.
 3. **Advanced free tools** Add mechanical and creature profiles, user-authored facial control maps, topology comparison and retargeting hints for OpenAnimator.
 
+## Distribution plan
+
+Keep individual repairs and profile export free. A paid Studio tool could compare and convert many selected models to a shared template. Consider Desktop only for workloads that exceed measured Studio limits. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Fleet rig conversion.** Match a reference skeleton against a collection, score uncertain matches, review exceptions and validate existing clips against each converted copy. Measure the manual corrections needed for 25 enemy variants.

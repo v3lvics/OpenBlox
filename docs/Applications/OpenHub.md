@@ -25,6 +25,10 @@ Distinguish bundled tools from independently installed plugins. Studio reserves 
 2. **Production workflow** Add workspace presets, keyboard shortcuts, compatibility inspection, readable migration previews and manual update guidance.
 3. **Advanced free tools** Add portable manifests, side-by-side version comparisons, recovery instructions and locally managed collections of projects.
 
+## Distribution plan
+
+The Community launcher works offline and needs no OpenBlox account. A future Desktop utility could prepare local packages. Cloud could coordinate team policies. Launching public tools and recovering workspaces stay free. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Studio operations for teams.** Offer centrally approved tool versions, staged rollouts, shared profiles and compatibility reports across projects. Evaluate an optional desktop deployment utility only after proving the manual flow. Begin with a report that identifies incompatible versions without collecting place content.

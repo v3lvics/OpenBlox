@@ -25,6 +25,10 @@ Sample the solved pose into an export copy. Preserve contact boundaries and cue 
 2. **Production workflow** Add simultaneous rigs, props, a curve editor, onion skinning, layers, IK pins, motion trails and a reusable pose shelf.
 3. **Advanced free tools** Add contact diagnostics, custom bone maps, manual retargeting, root-motion extraction, key reduction and marker exchange with OpenFX.
 
+## Distribution plan
+
+First Creator Store pilot candidate. Keep single-clip tools in Community. Package multi-rig batch conversion and exception review as a self-contained Pro operation. Evaluate Desktop for costly motion processing only after measuring Studio performance. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Motion processing for a whole library.** Learn a reusable mapping from artist-confirmed joint pairs. Process many takes against several character proportions, rank foot sliding and grip drift, then send failed ranges to a review queue. Explore motion-capture cleanup and secondary-motion bakes after validating input rights and format support.

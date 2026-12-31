@@ -25,6 +25,10 @@ Sample paths by accumulated distance. Track generated pieces by recipe, segment 
 2. **Production workflow** Add grid and angle tools, precise pivots, measurement, arrays, mirrored copies, spline fences, roads, cables and seeded scatter.
 3. **Advanced free tools** Add saved kit rules, linked replacement previews, collision reports, terrain-aware paths and portable building recipes.
 
+## Distribution plan
+
+Keep kit editing and single-building workflows in Community. Pro could apply district rules within Studio and export ordinary models. Evaluate Desktop for city-scale layout searches. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Parametric districts.** Define frontage, floor count, corner rules and setbacks. Generate editable building alternatives from a user-owned kit, preserve marked landmarks and compare instance budgets. Evaluate on a block of 20 buildings with a revised street boundary.

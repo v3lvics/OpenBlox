@@ -19,7 +19,7 @@ The tool checks the property on each part. A welded part can appear in the resul
 
 - [Compare Community and proposed Pro editions](docs/Product/Editions.md)
 - [Review competitor research and the 80% benchmark target](docs/Product/Benchmarks.md)
-- [Read the ownership and distribution proposal](docs/Product/Commercialization.md)
+- [Read the Creator Store plan and future Desktop and Cloud options](docs/Product/Commercialization.md)
 
 ## Build a tool
 

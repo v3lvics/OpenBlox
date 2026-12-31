@@ -25,6 +25,10 @@ The server owns casting, shared branch decisions and gameplay consequences. Clie
 2. **Production workflow** Add actor bindings, lighting, dialogue, subtitle localization, user-provided audio cues, synchronized starts and missing-player policies.
 3. **Advanced free tools** Add branching, nested sequences, reusable shot templates, alternate accessibility tracks and a multiplayer rehearsal panel.
 
+## Distribution plan
+
+Community owns scene playback, casting and fallback behavior. A Pro plugin could batch-check takes in the open project. Cross-project production reviews could later use Cloud with explicit uploads. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Virtual production.** Compare alternate takes across a shot list, batch-check camera occlusion over many cast combinations and queue review notes against exact frames. Explore suggested reframing around actors with different heights. Directors accept individual changes.

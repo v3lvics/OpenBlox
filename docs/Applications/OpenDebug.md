@@ -25,6 +25,10 @@ A replay reconstructs selected values from snapshots and deltas. It cannot repro
 2. **Production workflow** Add client/server correlation, state snapshots, replay navigation, histograms, local session comparisons and memory trends.
 3. **Advanced free tools** Add custom counters, assertions on event order, regression fixtures and source links to OpenScript where mappings exist.
 
+## Distribution plan
+
+Keep recording, redaction and local comparisons free. Shared history is a possible Cloud service. Evaluate a paid Studio edition only if it can deliver distinct local analysis without a subscription. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Shared regression tracking.** Store explicitly uploaded sanitized traces, compare builds against a team baseline and group repeated failures. Assign an owner to a regression and expire retained sessions on a defined schedule. Test with 30 seeded test runs containing several known regressions.

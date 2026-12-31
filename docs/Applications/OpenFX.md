@@ -25,6 +25,10 @@ Estimate simultaneous particles from rate, burst and lifetime. Screen coverage a
 2. **Production workflow** Add a visual graph, mesh and flipbook cues, camera and light tracks, parameter binding, pooling and quality variants.
 3. **Advanced free tools** Add reusable subgraphs, surface-aware triggers, trail paths, frame-budget warnings and timing exchange with OpenAnimator and OpenCinematic.
 
+## Distribution plan
+
+Keep graph editing, profiling and playback free. Evaluate local Pro variant generation first. Expensive simulation jobs could later use Desktop with a portable bake file. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Simulation baking and optimization.** Bake complex debris trajectories and procedural lightning paths to portable samples. Compare several simplified versions against a reference, then pick a variant by device measurements. Test batch production of 40 material variants with artist-defined bounds.

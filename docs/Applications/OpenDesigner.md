@@ -25,6 +25,10 @@ Measure visible bounds after layout settles. Intersect ancestor clip regions, di
 2. **Production workflow** Add a zoomable canvas, snap guides, responsive layouts, templates, reusable components, variants, styles, keyboard navigation and interaction previews.
 3. **Advanced free tools** Add localization stress tests, accessibility checks, data fixtures, theme switching and an OpenAnimator-compatible property timeline for UI transitions.
 
+## Distribution plan
+
+Ship design, responsive checks and component editing in Community. A local Pro plugin could compare and apply a versioned design pack across imported screens. Shared approvals and team history would require a later Cloud offering. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Design system publishing.** Track approved component versions across games. Show which overrides survive an upgrade. Generate screenshot comparisons for changed states, assign reviewers and roll out an approved version to selected projects. Investigate design-file imports only after verifying the provider API and licensing.

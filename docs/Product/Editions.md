@@ -2,7 +2,20 @@
 
 [Planning index](../README.md) · [Ownership and sales](Commercialization.md) · [Release scorecard](Benchmarks.md)
 
-**Proposal for all eleven tools.** A solo creator should be able to finish, ship, maintain and monetize a game with Community. Pro should pay for itself through work a team repeats often. The names, scopes and prices are planning assumptions.
+**Product direction.** A solo creator should be able to finish, ship, maintain and monetize a game with Community. Pro should pay for itself through work a team repeats often. Individual features and prices are hypotheses until tested.
+
+## What goes where
+
+| Product | Distribution | Availability and responsibility |
+| --- | --- | --- |
+| OpenBlox Community | Public MIT source and free GitHub releases, with a free Creator Store listing planned | The current release includes Find Unanchored. Community owns the local workspace, core authoring tools, data formats and exported runtimes. |
+| OpenBlox Pro | Separately authored proprietary plugins sold individually through the Roblox Creator Store | First commercial route after validation. A one-time purchase should deliver the advertised local operation in Studio. |
+| OpenBlox Desktop | Optional future companion, distributed separately | Consider for native processing, local project folders and package preparation when Studio limits have been measured. |
+| OpenBlox Cloud | Optional future hosted services | Consider for shared history, managed jobs and team coordination. Evaluate recurring charges against actual operating costs. |
+
+Community and Pro are editor editions. Desktop and Cloud describe where future work could run. Local editing, existing exports and in-game playback must work without either service. A buyer should be able to identify exactly what a paid Studio plugin does on its own before purchasing.
+
+OpenHub will surface available commands from its own bundle. Studio manages separately installed plugins. Until a supported integration is demonstrated, users exchange versioned documents and open each package through Studio. [Package and sales rules](Commercialization.md)
 
 ## Where the line falls
 

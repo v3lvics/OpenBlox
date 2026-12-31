@@ -18,7 +18,8 @@
 | 5 · Interface | [OpenDesigner](Applications/OpenDesigner.md) previews existing UI, then adds components and transitions | Validate the inventory across 36 layouts and preserve native children during export. |
 | 6 · World building | OpenBuilder sockets and paths feed protection masks to [OpenTerrain](Applications/OpenTerrain.md) | Rebuild a perimeter around a protected village, cancel mid-edit and verify restoration. |
 | 7 · Developer tools | [OpenScript](Applications/OpenScript.md) templates, [OpenDebug](Applications/OpenDebug.md) traces and [OpenData](Applications/OpenData.md) fixture rehearsal | Trace a failed placement, preserve manual code during regeneration and recover a synthetic profile. |
-| 8 · Paid pilot | One independently authored Pro operation with measured demand | Pass the [commercial review](Product/Commercialization.md) and demonstrate Community-only handoff. |
+| 8 · Paid pilot | Test OpenAnimator Pro batch processing as the first standalone Creator Store candidate | Confirm seller onboarding, pass the [commercial review](Product/Commercialization.md) and demonstrate Community-only handoff. |
+| Later · Desktop and Cloud | Evaluate local compute and hosted teamwork separately | Require measured need, a distribution review and a working offline path before choosing either investment. |
 
 These phases prioritize one creative workflow. A contributor can tackle an independent tool sooner if its fixtures and interfaces are ready. OpenDesigner layout checks, OpenBuilder snapping and OpenData offline fixtures have no timeline dependency.
 

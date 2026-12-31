@@ -2,9 +2,9 @@
 
 [Planning index](../README.md) · [Edition boundaries](Editions.md)
 
-**Recommended model.** Keep this repository MIT. Build an independently authored paid authoring tool in a separate private repository after validating demand. Start with a one-time Studio plugin purchase for a self-contained workflow. Consider recurring fees only for an independently reviewed service that incurs ongoing costs.
+**Selected route.** Keep this repository MIT. Validate the free workflow first, then offer a separate, proprietary Pro plugin through Roblox’s Creator Store as a one-time purchase. Desktop and Cloud are future options with independent release decisions.
 
-This is a distribution proposal. No seller onboarding, commercial license, private package, billing service or price has been approved here.
+Seller eligibility and Stripe onboarding remain unverified. The product direction authorizes planning only. Pricing, license terms and store submissions need separate launch decisions.
 
 ## What can be exclusive
 
@@ -28,9 +28,22 @@ For each future paid contribution, document whether the seller authored it, obta
 
 **Example first candidate.** OpenAnimator Pro could take 30 Community clips, map them to three rigs, rank possible problems and save corrected copies for review. The customer buys the batch operation. Community keeps the same single-clip editor and native export. Start with a single product to measure maintenance and support burden before committing to eleven paid editions.
 
+## Protecting paid work
+
+| Boundary | What it protects | Practical limit |
+| --- | --- | --- |
+| Private source and build jobs | Unreleased code, development history and internal materials | A delivered plugin can be inspected. |
+| Creator Store listing | Acquisition through the official seller and a clear support channel | Roblox explicitly says asset privacy provides no DRM. A local entitlement check cannot keep shipped Luau secret. |
+| Optional compiled Desktop worker | Packaging and local compute outside Studio | Native binaries can also be inspected. Choose this route for performance or filesystem integration. |
+| Optional Cloud service | A proprietary operation that runs solely on a controlled server | Requires ongoing availability, authorization checks per job, data handling and support. |
+
+For suspected copying, preserve the original release, dates, source history, relevant contributor agreements and the disputed listing. Identify exactly which original Pro material was copied. Respect authorized MIT redistribution. Use Rights Manager for substantiated Roblox claims. [Creator Store FAQ](https://create.roblox.com/docs/production/creator-store)
+
 ## Sales routes and constraints
 
 ### A. Paid Studio plugin through the Creator Store
+
+Check [Seller Onboarding](https://create.roblox.com/settings/eligibility/priced-assets) on the intended individual account. Confirm age or ID verification, account standing, two-step verification, supported region and completed Stripe setup. Sellers aged 13–17 need the required guardian participation. Confirm the dashboard actually permits USD pricing before committing to a date. Account verification alone covers only part of this process.
 
 Roblox documents USD plugin sales through a qualified seller account with Stripe onboarding. At research time the documented plugin range was $4.99 to $249.99. Eligibility includes age or guardian requirements, supported regions, two-step verification and asset ownership. The documentation currently requires individual ownership for sale and excludes group-owned assets. Verify the intended seller and ownership before publishing. [Creator Store requirements and pricing](https://create.roblox.com/docs/production/creator-store)
 
@@ -40,6 +53,8 @@ Ship a self-contained, readable plugin. Roblox restricts obfuscation and remote 
 
 ### B. Optional desktop processing
 
+Roblox documents plugin communication over localhost with separately distributed applications. Prototype explicit file exchange first. A later connection should be user-initiated, limited to approved operations and revocable. Keep the desktop application separately distributed. [Plugin HTTP guidance](https://create.roblox.com/docs/cloud-services/http-service)
+
 For compute-heavy terrain jobs, a separate desktop product could read a user-exported recipe and produce ordinary data files. Verify distribution, permitted integration, code signing, platform policies and local tax and refund obligations independently. Offer a manual file workflow first. Exclude external payment prompts from Studio until the specific route has been cleared.
 
 ### C. Optional managed services
@@ -47,6 +62,8 @@ For compute-heavy terrain jobs, a separate desktop product could read a user-exp
 Evaluate collaboration, shared trace history and scheduled operations after learning real storage and support costs. Keep genuinely hosted computation on the service. Enforce access on the service, use scoped authorization, minimize uploaded data, offer deletion and export, and define a read-only exit period. Start with synthetic data. Keep production player records out of the first pilot.
 
 ## Price experiments
+
+Use USD 19.99 for OpenAnimator Pro and USD 14.99 for OpenDesigner Pro as initial interview anchors. Test the latter against a standalone design-pack upgrade workflow. If its value comes entirely from hosting, revisit the product before listing. Set final prices only after testing demand.
 
 | Hypothesis | Pilot | Stop condition |
 | --- | --- | --- |

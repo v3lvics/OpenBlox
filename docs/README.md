@@ -28,6 +28,6 @@ The specifications below are proposals. Only the selection utility in the Builde
 2. [Shared architecture](Product/Shared-Architecture.md) describes the project contracts and an end-to-end integration exercise.
 3. [Community and Pro](Product/Editions.md) compares free and paid scopes for all eleven apps.
 4. [Competition and benchmarks](Product/Benchmarks.md) connects product research to the proposed 80% target.
-5. [Ownership and sales](Product/Commercialization.md) explains the proposed private Pro boundary and questions to resolve before selling.
+5. [Ownership and sales](Product/Commercialization.md) covers the Creator Store plan, source protection, seller requirements and future Desktop and Cloud options.
 
 Each specification includes a walkthrough, technical design, three Community milestones, a Pro hypothesis, linked competitor evidence and reproducible acceptance tasks. The research reflects published descriptions reviewed on 31 December 2026. Hands-on results belong in a separate dated benchmark record.

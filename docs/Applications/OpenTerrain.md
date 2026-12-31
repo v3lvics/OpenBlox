@@ -25,6 +25,10 @@ Check current cells against the snapshot before writing. Stop on concurrent edit
 2. **Production workflow** Add layers, brush masks, lakes, drainage paths, biome painting, user-supplied heightmaps and reproducible vegetation placement.
 3. **Advanced free tools** Add a visual recipe graph, tile seam inspection, slope maps, region comparison, local erosion filters and OpenBuilder path exchange.
 
+## Distribution plan
+
+Keep local generation, masks and recovery in Community. Benchmark tiled erosion before choosing a Studio Pro plugin or a separate Desktop worker. Avoid selling a plugin that depends on an unavailable worker. [Edition boundaries](../Product/Editions.md)
+
 ## Pro proposal
 
 **Large-world processing.** Explore an optional desktop worker for high-resolution hydraulic and thermal simulation, tiled drainage, resumable builds and multiple seed comparisons. Return ordinary height fields, material maps and simplified recipes. Keep terrain usable after removing the worker.
