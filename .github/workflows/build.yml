@@ -1,0 +1,53 @@
+name: Build OpenBlox
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch pinned tools
+        run: |
+          curl -fsSL --retry 3 https://github.com/rojo-rbx/rojo/releases/download/v7.8.1/rojo-7.8.1-linux-x86_64.zip -o rojo.zip
+          curl -fsSL --retry 3 https://github.com/luau-lang/luau/releases/download/0.751/luau-ubuntu.zip -o luau.zip
+          echo "4d451aa970f3c5f2bd28382fab7998c4e4e15c2090ba5dbd59b807d6eeacd863  rojo.zip" | sha256sum -c
+          echo "5078ded062b0fbc9a9250974b4bcaa6cd10886c24ca4cefa75ef6ab6bd4af1e9  luau.zip" | sha256sum -c
+          unzip -q rojo.zip
+          unzip -q luau.zip
+          chmod +x rojo luau luau-compile
+      - name: Check Luau and build plugin
+        run: |
+          find src tests -name '*.luau' -print0 | xargs -0 ./luau-compile --null
+          ./luau tests/collect.luau
+          ./rojo build -o OpenBlox.rbxm
+          sha256sum OpenBlox.rbxm > OpenBlox.rbxm.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OpenBlox
+          path: OpenBlox.rbxm*
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: OpenBlox
+      - name: Publish plugin
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c OpenBlox.rbxm.sha256
+          gh release create "$GITHUB_REF_NAME" OpenBlox.rbxm OpenBlox.rbxm.sha256 --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --title "OpenBlox $GITHUB_REF_NAME"
